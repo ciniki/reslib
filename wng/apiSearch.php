@@ -12,7 +12,7 @@
 // Returns
 // ---------
 // 
-function ciniki_reslib_wng_apiSearch(&$ciniki, $tnid, $request) {
+function ciniki_reslib_wng_apiSearch(&$ciniki, $tnid, &$request) {
 
     ciniki_core_loadMethod($ciniki, 'ciniki', 'wng', 'private', 'cacheImageAdd');
     ciniki_core_loadMethod($ciniki, 'ciniki', 'core', 'private', 'makeKeywords');
