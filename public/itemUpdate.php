@@ -122,7 +122,6 @@ function ciniki_reslib_itemUpdate(&$ciniki) {
     //
     if( isset($_FILES) ) {
         foreach($_FILES as $field_name => $file) {
-            error_log($field_name);
             if( $field_name != 'org_filename' ) {
                 error_log('UNKNOWN FILE: ' . $field_name);
                 continue;
