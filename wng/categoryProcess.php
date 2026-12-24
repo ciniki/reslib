@@ -202,6 +202,6 @@ function ciniki_reslib_wng_categoryProcess(&$ciniki, $tnid, &$request, $section)
         'items' => $subcats,
         ];
 
-    return array('stat'=>'ok', 'blocks'=>$blocks);
+    return array('stat'=>'ok', 'blocks'=>$blocks, 'clear'=>'yes', 'stop'=>'yes');
 }
 ?>
